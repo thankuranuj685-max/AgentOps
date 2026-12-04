@@ -1,0 +1,22 @@
+
+# Python virtual environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Node dependencies
+node_modules/
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# Python cache
+.pytest_cache/
